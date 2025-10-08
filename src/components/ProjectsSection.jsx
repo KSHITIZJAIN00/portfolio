@@ -16,7 +16,7 @@ const projects = [
   description: "Agile task management app with real-time updates, Scrum boards, and GitHub OAuth integration.",
   image: "/projects/Screenshot 2025-10-08 205446.png",
   tags: ["Node.js", "Express.js", "MongoDB", "WebSocket" ,"Github O auth"],
-  demoUrl: "https://task-manager-application-qpqz.onrender.com/log-in",
+  demoUrl: "https://task-manager-application-qpqz.onrender.com",
   githubUrl: "https://github.com/KSHITIZJAIN00/TASK_ME_-Cloud_based_task_manager-",
 
   },
